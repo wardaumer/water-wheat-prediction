@@ -7,7 +7,7 @@ st.title("Wheat Water Requirement Prediction")
 # Load the trained model (cached so it loads only once)
 @st.cache_resource
 def load_model():
-    return joblib.load("wheat_model.pkl")
+    return joblib.load("wheat_model (6).pkl")
 
 model = load_model()
 
